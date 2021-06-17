@@ -1,5 +1,3 @@
-Functional requirments
-
 The system shall provide a list of macro-food grouped by:
 - Day: Food to be eaten daily
 - Week: Food to be eaten weekly
